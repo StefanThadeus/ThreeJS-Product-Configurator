@@ -6,7 +6,9 @@ import { easing } from "maath";
 import { DECALS } from "../constants";
 
 export const Shirt = (props) => {
-  const { nodes, materials } = useGLTF("/shirt_baked_collapsed.glb");
+  const { nodes, materials } = useGLTF(
+    import.meta.env.BASE_URL + "shirt_baked_collapsed.glb"
+  );
   const snap = useSnapshot(appState);
 
   const texture = useTexture(`${snap.selectedDecal}.png`);
@@ -35,5 +37,5 @@ export const Shirt = (props) => {
   );
 };
 
-useGLTF.preload("/shirt_baked_collapsed.glb");
+useGLTF.preload(`${import.meta.env.BASE_URL}/shirt_baked_collapsed.glb`);
 DECALS.forEach((decal) => useTexture.preload(`${decal}.png`));
