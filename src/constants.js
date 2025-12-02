@@ -1,0 +1,10 @@
+export const COLORS = [
+  "#ccc",
+  "#EFBD4E",
+  "#80C670",
+  "#726DE8",
+  "#EF674E",
+  "#353934",
+];
+
+export const DECALS = ["react", "three2", "pmndrs"];
